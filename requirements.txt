@@ -1,0 +1,6 @@
+aiogram
+groq
+python-pptx
+python-dotenv
+requests
+
